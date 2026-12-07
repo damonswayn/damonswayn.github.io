@@ -1,7 +1,7 @@
 ---
 layout: post
 title:  "The cost of speed"
-date:   2026-12-07 21:00:00 +1000
+date:   2026-12-07 21:00:00 +1100
 categories: ["ai", "llm"]
 tags: ["ai", "llm"]
 preamble: "Fast, cheap or good?"
