@@ -1,7 +1,7 @@
 ---
 layout: post
 title:  "Just because AI can, doesn’t mean AI should."
-date:   2026-02-22 16:00:00 +1000
+date:   2026-02-28 16:00:00 +1000
 categories: ["ai", "llm"]
 tags: ["ai", "llm"]
 preamble: "Thoughts on responsible business investment in an AI world."
